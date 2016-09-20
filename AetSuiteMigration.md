@@ -1,4 +1,4 @@
-## Migrate AET Suite to AET 1.4
+## Migrate AET Suite to AET 2.0
 ### Preparing the suite XML
 You should perform the following changes in your project suite XML:
 

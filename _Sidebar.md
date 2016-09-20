@@ -74,7 +74,4 @@
     * [[Database Structure|DatabaseStructure]]
     * [[Logs|Logs]]
 * [[What's new|WhatsNew]]
-    * [[Migrate AET suite from 1.3.2 to 1.4|AetSuiteMigration]]
-
-### Releases
-* [[1.4.5|Documentation-1.4.5]]
+    * [[Migrate AET suite from 1.3.2 to 2.0|AetSuiteMigration]]
