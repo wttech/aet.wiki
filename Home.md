@@ -1,3 +1,5 @@
+![Automated Exploratory Tests](misc/img/logo.png)
+
 # Getting Started
 
 ## What is AET
