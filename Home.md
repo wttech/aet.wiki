@@ -1,6 +1,5 @@
+![Automated Exploratory Tests](/Cognifide/aet/wiki/assets/misc/aet-logo.png)
 # Getting Started
-
-![Automated Exploratory Tests](assets/misc/aet-logo.png)
 
 ## What is AET
 
