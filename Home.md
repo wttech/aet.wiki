@@ -1,4 +1,4 @@
-![Automated Exploratory Tests](assets/misc/logo.png)
+![Automated Exploratory Tests](assets/misc/aet-logo.png)
 
 # Getting Started
 
