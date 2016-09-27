@@ -37,8 +37,8 @@ Base api path:
 * **URL**: `/metadata`
 * **HTTP Method**: POST
 * **Parameters**: raw JSON in POST body
-* **Example**: http://aet.example.com/api/metadata [raw json in post body] 
-* **Description**: This method increments version number before saving to DB and returns updated suite object in json format.<br/><br/> Returns status 409 if given suite is locked.
+* **Example**: http://aet.example.com/api/metadata `[raw json in post body]`
+* **Description**: This method increments version number before saving to DB and returns updated suite object in json format. Returns status 409 if given suite is locked.
 --------
 ##### Get lock for suite
 * **URL**: `/lock`
@@ -50,22 +50,22 @@ Base api path:
 ##### Try to set lock
 * **URL**: `/lock`
 * **HTTP Method**: POST
-* **Parameters**: `value` - additional info for lock (currently it's correlationId only)<br/><br/> "company-project-name" as last part of path 
-* **Example**: http://aet.example.com/api/lock/cognifide-example-mysimplesuite <br/><br/> [value=cognifide-example-mysimplesuite-12312454]
+* **Parameters**: `value` - additional info for lock (currently it's correlationId only) "company-project-name" as last part of path 
+* **Example**: http://aet.example.com/api/lock/cognifide-example-mysimplesuite `[value=cognifide-example-mysimplesuite-12312454]`
 * **Description**: This methods sets lock only if there is no lock already set for given suite. Returns status 409 if given suite is already locked.
 --------
 ##### Update heart beat
 * **URL**: `/lock`
 * **HTTP Method**: PUT
-* **Parameters**: `value` - additional info for lock (currently it's correlationId only)<br/><br/> "company-project-name" as last part of path 
-* **Example**: http://aet.example.com/api/lock/cognifide-example-mysimplesuite <br/><br/> [value=cognifide-example-mysimplesuite-12312454] 
+* **Parameters**: `value` - additional info for lock (currently it's correlationId only) "company-project-name" as last part of path 
+* **Example**: http://aet.example.com/api/lock/cognifide-example-mysimplesuite `[value=cognifide-example-mysimplesuite-12312454]` 
 * **Description**: This method extends the duration of a lock for given suite. 
 --------
 ##### Gets list of all suites in system
 * **URL**: `/config/list`
 * **HTTP Method**: GET
 * **Example**: http://aet.example.com/api/config/list 
-* **Description**: Returns all suites for all projects in all companies as html list of links to reports and metadatas<br> (this method will change or will be removed in near future- for now it stays only for devs and testing purposes). 
+* **Description**: Returns all suites for all projects in all companies as html list of links to reports and metadata (this method will change or will be removed in near future- for now it stays only for devs and testing purposes). 
 --------
 ##### Get all locked suites
 * **URL**: `/config/locks`
