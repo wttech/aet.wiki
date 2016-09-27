@@ -13,18 +13,18 @@ Base api path:
 `http://<Domain_or_IP_Address>:<PORT>/api`
 
 ##### Get artifact by artifact Id
+* Returns file from DB as `application/octet-stream` (even for json files), if not found or error occurred json message with `application/json` content type is returned.
 * **URL**: `/artifact`
 * **HTTP Method**: GET
 * **Parameters**: `company`, `project`, `id`
 * **Example**: http://aet.example.com/api/artifact?company=cognifide&project=example&id=56fa80c1ab21c61f14bfef45
-* Returns file from DB as `application/octet-stream` (even for json files), if not found or error occurred json message with `application/json` content type is returned.
 --------
 ##### Get metadata by correlationId
+* Returns newest version of metadata identified by provided correlationId. 
 * **URL**: `/metadata`
 * **HTTP Method**: GET
 * **Parameters**: `company`, `project`, `correlationId` 
 * **Example**: http://aet.example.com/api/metadata?company=cognifide&project=example&correlationId=cognifide-example-1459257500567 
-* Returns newest version of metadata identified by provided correlationId. 
 --------
 ##### Get metadata by suite name
 * **URL**: `/metadata`
