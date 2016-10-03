@@ -76,4 +76,4 @@
 * [[What's new|WhatsNew]]
     * [[Migrate AET suite from 1.3.2 to 2.0|AetSuiteMigration]]
 * Releases
-    * [[AET 2.0.0][Documentation-2.0.0]]
+    * [[AET 2.0.0|Documentation-2.0.0]]
