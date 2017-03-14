@@ -1,6 +1,6 @@
 ### Client Application
 
-The AET client application comes the a form of a plugin for the *Maven* build automation tool -- `aet-maven-plugin`. This plugin connects to the AET application in order to run the specified test suite.
+The AET client application comes with a sort of a plugin to the *Maven* build automation tool -- `aet-maven-plugin`. This plugin connects to the AET application in order to run the specified test suite.
 
 #### Usage
 
@@ -31,12 +31,8 @@ mvn aet:run -DtestSuite=FULL_PATH_TO_TEST_SUITE
 | --------- | ----------- | ------------- | --------- |
 | `testSuite` | The full path to the suite definition file (at least a file name with an extension, e.g. `testSuite.xml`).| suite.xml | no |
 | `endpointDomain` | the URL to the main AET domain | http://localhost:8181 | no |
-| `userName` | ActiveMQ user name. | karaf | no |
-| `password` | ActiveMQ password. | karaf | no |
-| `outTopic` | Active MQ outgoing queue name. | AET.runner-out | no |
-| `inQueue` | Active MQ incomming queue name. | AET.runner-in | no |
 | `domain` | Overrides the *domain* parameter value from the test suite definition. | - | no |
-| `timeout` | Milliseconds to detect the timeout since the last message received from AET. This is useful to abort the test run if there is no activity for a long time. | 300000 (5 minutes) | no |
+| `timeout` | Milliseconds to detect the timeout since the last status received from AET. This is useful to abort the test run if there is no activity for a long time. | 300000 (5 minutes) | no |
 | `xUnit` | The flag that indicates whether the xUnit report should be generated and downloaded or not.| false | no |
 
 ##### Test results
@@ -47,7 +43,7 @@ The result of successful command line execution of the AET test suite is the `re
 
 There are a few sample commands with a different parameter set below.
 
-By default, `aet-maven-plugin` connects to the AET application using the port 8181 of localhost. If your AET application is deployed on the other machine e.g. under the URL `http://aet.example.com`, you can tell the plugin to connect to that machine in the following way:
+By default, `aet-maven-plugin` connects to the AET application using the port 8181 of localhost. If your AET application has been deployed to some other machine e.g. under the URL `http://aet.example.com`, you can tell the plugin to connect to that machine in the following way:
 ```
 mvn aet:run -DtestSuite=suite.xml -DendpointDomain=http://aet.example.com
 ```
@@ -57,7 +53,7 @@ If all URLs in your test suite point to a single domain, you can specify it so i
 mvn aet:run -DtestSuite=suite.xml -Ddomain=https://en.wikipedia.org
 ```
 
-If you want the test run to fail if it's run takes too much time, you can specify the timeout (in milliseconds) in the following way:
+If you want the test run to fail if its run takes too much time, you can specify the timeout (in milliseconds) in the following way:
 ```
 mvn aet:run -DtestSuite=suite.xml -Dtimeout=2000
 ```
