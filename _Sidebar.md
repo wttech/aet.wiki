@@ -32,6 +32,7 @@
             * [[Resolution|ResolutionModifier]]
             * [[Sleep|SleepModifier]]
             * [[Wait For Page Loaded|WaitForPageLoadedModifier]]
+            * [[Execute Java Script|ExecuteJavaScriptModifier]]
         * [[Comparators|Comparators]]
             * [[Accessibility|AccessibilityComparator]]
             * [[Client Side Performance|ClientSidePerformanceComparator]]
@@ -80,3 +81,4 @@
 * [[FAQ|FAQ]]
 * Releases
     * [[AET 2.0.0|Documentation-2.0.0]]
+    * [[AET 2.1.0|Documentation-2.1.0]]
