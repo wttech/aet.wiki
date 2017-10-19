@@ -6,7 +6,7 @@ Module name: **header**
 
 | ! Important information |
 |:----------------------- |
-| In order to use this modifier it must be declared before the open module in the definition of the test suite XML and *[[proxy|SuiteStructure#proxy]]* must be used. |
+| In order to use this modifier it must be declared before the open module in the definition of the test suite XML and [[proxy⎮SuiteStructure#proxy]] must be used. |
 
 ##### Parameters
 
