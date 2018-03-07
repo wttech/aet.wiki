@@ -44,7 +44,7 @@ Resource name: source
 </suite>
 ```
 
-[Remove Nodes Data Filter|RemoveNodesDataFilter]
+[Remove Nodes Data Filter|RemoveNodesDataFilter.md]
 
 | ! Important information |
 |:----------------------- |
