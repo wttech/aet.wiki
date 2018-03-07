@@ -44,6 +44,8 @@ Resource name: source
 </suite>
 ```
 
+[Remove Nodes Data Filter|RemoveNodesDataFilter]
+
 | ! Important information |
 |:----------------------- |
 | [[Extract Element Data Filter|ExtractElementDataFilter]], [[Remove Lines Data Filter|RemoveLinesDataFilter]] and [[Remove Nodes Data Filter|RemoveNodesDataFilter]] can be applied to collected source before comparison to modify source data that is to be compared. |
