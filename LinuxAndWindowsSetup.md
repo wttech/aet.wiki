@@ -53,7 +53,6 @@ The content of these files should be `felix.fileinstall.dir=./../aet_configs/cur
          * Set “Report application domain”: `https://aet-example.cognifide.com/report` 
 18. Run example/test job.
 
-
 #### AET deployment
 Here's a description where to deploy all the artifacts.
 
