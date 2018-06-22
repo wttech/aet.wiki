@@ -6,7 +6,7 @@ This tag is definition of the single test in test suite. Test suite can contain 
 
 | Attribute name | Description | Mandatory |
 | -------------- | ----------- | --------- |
-| `name` | Name of the test. Should consists only of letters, digits and/or characters: `-`, `_`. This value is also presented on report (more details in [[Suite Report|SuiteReport]] section). | yes |
+| `name` | Name of the test. Should consists only of letters, digits and/or characters: `-`, `_`. This value is also presented on report (more details in [Suite Report](https://github.com/Cognifide/aet/wiki/SuiteReport) section. | yes |
 | `useProxy` | Defines which (if any) *Proxy* should be used during collection phase. If not provided or empty, proxy won't be used. If set to `"rest"` *Rest Manager* will be used. Otherwise *Proxy Manager* with provided name will be used (see [Proxy](#proxy)). Proxy is needed by Status Codes Collector and Header Modifier. | no |
 
 Each **test** element contains:
