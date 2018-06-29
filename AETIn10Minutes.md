@@ -15,12 +15,12 @@ You need to download and install the following software:
 
 ### Set Up Vagrant
 
-Open a command prompt *as the administrator* and execute the following commands:
+Open a command prompt **as the administrator** and execute the following commands:
 * `vagrant plugin install vagrant-omnibus`
 * `vagrant plugin install vagrant-berkshelf`
 * `vagrant plugin install vagrant-hostmanager`
 
-Clone the repository and inside, navigate to the `vagrant` module directory. Run `berks install` and then `vagrant up` to start the virtual machine. This process may take a few minutes.
+Clone the project repository and inside, navigate to the `vagrant` module directory. Run `berks install` and then `vagrant up` to start the virtual machine. This process may take a few minutes.
 
 ### Set Up the Test
 
