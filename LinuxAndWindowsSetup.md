@@ -21,13 +21,13 @@ Please note that full list of required tools and its versions can be found in [S
 2. Turn off Windows Firewall (both, private and public network location settings).
 3. Install JDK 8 and set JAVA_HOME variable: C:\Program Files\Java\jdkYouVersion.
 4. Create dir under C:\ for karaf files. Preferably C:\aet\.
-5. Unpack [Apache Karaf 4.1.4](https://archive.apache.org/dist/karaf/4.1.4/apache-karaf-4.1.4.zip) to *C:\aet\karaf\current*.
+5. Unpack [Apache Karaf 4.2.0](https://archive.apache.org/dist/karaf/4.2.0/apache-karaf-4.2.0.zip) to *C:\aet\karaf\current*.
 6. Update JAVA memory settings in *C:\aet\karaf\current\bin\setenv.bat* file.
 7. Unpack “configs.zip” to  *C:\aet\karaf\aet_configs\current*.
 8. Unpack “features.zip” to *C:\aet\karaf\aet_features\current*.
 9. Unpack “bundles.zip” to  *C:\aet\karaf\aet_bundles\current*.
-10. Add two files in *C:\aet\karaf\current\deploy*: “org.apache.felix.fileinstall-configs.cfg” and “org.apache.felix.fileinstall-features.cfg”.
-The content of these files should be `felix.fileinstall.dir=./../aet_configs/current` and `felix.fileinstall.dir=./../aet_features/current` respectively.
+10. Add three files in *C:\aet\karaf\current\etc*: “org.apache.felix.fileinstall-aet_configs.cfg”, “org.apache.felix.fileinstall-aet_bundles.cfg” and “org.apache.felix.fileinstall-aet_features.cfg”.
+The content of these files should be `felix.fileinstall.dir=./../aet_configs/current`, `felix.fileinstall.dir=./../aet_bundles/current` and `felix.fileinstall.dir=./../aet_features/current` respectively.
 10. Unpack nssm-2.24 under *C:\aet*.
 11. Install Karaf as Windows service:
     * run `C:\aet\nssm-2.24\win64\nssm.exe install apache-karaf`
@@ -58,7 +58,7 @@ Here's a description where to deploy all the artifacts.
 
 | Artifact                       | Environment     | Default folder                         |
 | ------------------------------ | --------------- | -------------------------------------- |
-| apache-karaf-4.1.4.zip         | Windows - Karaf | C:\aet\karaf\current                   |
+| apache-karaf-4.2.0.zip         | Windows - Karaf | C:\aet\karaf\current                   |
 | browsermob-proxy-2.0.0-bin.zip | Windows - Karaf | C:\aet\browsermob-proxy-2.0.0          |
 | bundles.zip                    | Windows - Karaf | C:\aet\karaf\aet_bundles\current       |
 | configs.zip                    | Windows - Karaf | C:\aet\karaf\aet_configs\current       |
