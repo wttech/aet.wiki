@@ -6,9 +6,7 @@
 * How To Use
     * [[Environment Setup|EnvironmentSetup]]
         * [[Basic Setup|BasicSetup]]
-        * Advanced Setup
-            * [[Linux and Windows Setup|LinuxAndWindowsSetup]]
-            * [[OSGi Configuration|OsgiConfiguration]]
+        * [[Advanced Setup|AdvancedSetup]]
     * [[Defining Suite|DefiningSuite]]
         * [[Suite Structure|SuiteStructure]]
         * [[Best practices|BestPractices]]
@@ -75,7 +73,7 @@
         * [[Test Executor|TestExecutor]]
         * [[Runner|Runner]]
         * [[Worker|Worker]]
-        * [[REST API|RestAPI]]
+        * [[Web API|WebAPI]]
         * [[Cleaner|Cleaner]]
     * [[Test Processing|TestProcessing]]
     * [[Lock Mechanism|LockMechanism]]
@@ -84,6 +82,7 @@
 * [[What's new|WhatsNew]]
 * [[FAQ|FAQ]]
 * [[Troubleshooting|Troubleshooting]]
+* [[Upgrade Notes|UpgradeNotes]]
 * Releases
     * [[AET 2.0.0|Documentation-2.0.0]]
     * [[AET 2.1.0|Documentation-2.1.0]]
