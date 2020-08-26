@@ -7,6 +7,7 @@ Module name: **wait-for-element-to-be-visible**
 | ! Important information |
 |:----------------------- |
 | In order to use this modifier it must be declared after the open module in the definition of the XML test suite.|
+| By **Visible** it means that element size is non 0 and it is not covered by any other elements. |
 
 ##### Parameters
 | Parameter | Default value | Description | Mandatory |
