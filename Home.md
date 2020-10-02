@@ -1,4 +1,4 @@
-![AET](/Cognifide/aet/wiki/assets/misc/aet-logo.png "AET logo")
+![AET](/Cognifide/aet/blob/master/documentation/src/main/wiki/assets/misc/aet-logo-small.png "AET logo")
 # Getting Started
 
 ## What is AET?
