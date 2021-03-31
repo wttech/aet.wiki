@@ -16,8 +16,6 @@ Module name: **resolution**
 | `height` | int (1 to 35000) | Window height | no |
 | `samplingPeriod` | int (milliseconds) | Used when `height` is not defined. Defaults to 100ms (see notes below) | no |
 
-TODO: Change 15000 to 35000 when (https://github.com/Cognifide/aet/pull/387) is merged.
-
 | Note |
 |:------ |
 | When `height` is not specified then it's computed by JavaScript (using `document.body.scrollHeight` property). |
